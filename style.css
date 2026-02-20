@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+nav .nav__top{
+    background-color: #404040;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    color: white;
+    padding: 20px;
+
+}
+
+
+nav .nav__button{
+    width:240px ;
+    height: 50px;
+    border-radius:30px ;
+    font-size: 16px;
+    font-style: bold;
+    font-weight: 700px;
+}
+
+
+.nav__bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+
+    padding: 20px 0;
+    color: black;
+    background-color: #fff;
+}
+
+.nav__bottom ul{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    font-size: 12px;
+    list-style: none;
+    font-weight: 700px;
+}
+
+header{
+    background-image: url(./Rectangle\ 1.png);
+    background-repeat: no-repeat;
+    font-size: cover;
+}
+
+header{
+    background-image: url(./Rectangle\ 5.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 532px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+
+header h1{
+    font-size: 14px;
+    font-weight: 700px;
+    font-style: bold;
+
+}
+
+header p{
+    font-size: 40px;
+    font-weight: 700px;
+    color: rgb(117,117,117);
+ 
+}
+
+header button{
+    background-color: #E05100;
+    width: 240px;
+    height: 60px;
+    border-radius: 30px;
+    color: #fff;
+}
+
+main .s1 .kartalar{
+    padding: 0 200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+main  .s1 .kartalar{
+    width: 240px;
+    height: 264px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    border-radius: 30px;
+    border: 1px solid black;
+}
+
+
+main .s1{
+    padding: 120px;
+    text-align: center;
+
+}
+
+main .s1 button{
+    width: 240px;
+    height: 60px;
+    border-radius: 30px;
+    background-color: #E05100;
+    font-family: Montserrat;
+    font-style: bold;
+    font-size: 16px;
+    color: #FFFFFF;
+    border: none;
+}
